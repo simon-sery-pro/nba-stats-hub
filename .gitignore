@@ -80,3 +80,5 @@ apply-migration.js
 
 # Claude Code
 .claude/
+
+SETUP*
